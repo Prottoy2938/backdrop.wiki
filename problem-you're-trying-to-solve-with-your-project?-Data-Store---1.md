@@ -1,0 +1,1 @@
+Changing your background during a video recording. Often people don't want to share their environment when they are recording themselves. This application might help them. 
